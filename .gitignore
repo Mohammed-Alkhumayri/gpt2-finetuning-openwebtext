@@ -1,0 +1,10 @@
+# Made by running the notebook
+gpt2-openwebtext-finetuned/
+.ipynb_checkpoints/
+
+# Python
+.venv/
+venv/
+__pycache__/
+validation_loss.png
+!images/validation_loss.png

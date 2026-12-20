@@ -1,0 +1,11 @@
+{
+  "train_articles": 200,
+  "test_articles": 100,
+  "epochs": 2,
+  "device": "cpu",
+  "base_perplexity": 22.83,
+  "finetuned_perplexity": 21.43,
+  "change_percent": -6.1,
+  "test_articles_improved": 65,
+  "quick_test": false
+}
